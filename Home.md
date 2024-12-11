@@ -10,9 +10,9 @@
 | Miembro | Implicación |
 | ------------- | ------------- |
 | [Aragón Sánchez, Alejandro](https://github.com/alearasan) | 9 |
-| [Chico Castellano, Álvaro](https://github.com/Alvar0j) | 9 |
+| [Chico Castellano, Álvaro](https://github.com/alvaroChico2408) | 9 |
 | [Guillén Fernandez, David](https://github.com/davguifer) | 10 |
-| [Jiménez Osuna, Álvaro](https://github.com/nombredeusuariodegithub) | 8 |
+| [Jiménez Osuna, Álvaro](https://github.com/Alvar0j) | 8 |
 | [Linares Barrera, Jaime](https://github.com/Jaime-Linares) | 10 |
 | [López Osuna, Ángela](https://github.com/angelalop03) | 7 |
 
