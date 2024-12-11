@@ -14,9 +14,9 @@
 ## Miembros del Grupo
 
 - [Aragón Sánchez, Alejandro](https://github.com/alearasan)
-- [Chico Castellano, Álvaro](https://github.com/Alvar0j)
+- [Chico Castellano, Álvaro](https://github.com/alvaroChico2408)
 - [Guillén Fernandez, David](https://github.com/davguifer)
-- [Jiménez Osuna, Álvaro](https://github.com/nombredeusuariodegithub)
+- [Jiménez Osuna, Álvaro](https://github.com/Alvar0j)
 - [Linares Barrera, Jaime](https://github.com/Jaime-Linares)
 - [López Osuna, Ángela](https://github.com/angelalop03)
 
