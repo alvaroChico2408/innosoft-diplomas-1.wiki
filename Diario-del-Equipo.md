@@ -1,4 +1,4 @@
-# Diario del Equipo - Proyecto Innosoft Diplomas
+# Diario del Equipo - Proyecto innosoft-diplomas-1
 
 ## Información General del Equipo
 
