@@ -98,7 +98,8 @@
 ### ACTA 2024-08
 
 **Fecha:** 07/12/2024  
-**Asistentes**: David Guillén Fernández
+**Asistentes**: David Guillén Fernández.
+
 **Descripción:** Reunión corta en la que el presidente nos aportó tanto el correo como la contraseña de aplicación para configurar la aplicación con la cuenta que ellos tenían pensado implantar
 
 **Acuerdos tomados:** No se realizó ningún acuerdo.
@@ -108,6 +109,7 @@
 
 **Fecha:** 13/12/2024  
 **Asistentes**: Alejandro Aragón Sánchez, Álvaro Chico Castellano, David Guillén Fernández, Álvaro Jiménez Osuna, Jaime Linares Barrera, Ángela López Oliva.
+
 **Descripción:** Reunión de cierre del proyecto donde se comentarón los aspectos positivos y negativos sobre la organización del equipo y de las tareas. Se hizo un repaso general de la funcionalidad y repasamos que todo estuviera en orden. 
 
 **Acuerdos tomados:**
